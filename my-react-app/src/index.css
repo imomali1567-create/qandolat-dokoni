@@ -1,0 +1,9 @@
+/* Base entry reset; full design tokens live in App.css */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+}
